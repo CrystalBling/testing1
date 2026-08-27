@@ -1,0 +1,6 @@
+{
+  "name": "Markets Everywhere",
+  "description": "TradingView-style global market intelligence hub featuring interactive indices, real-time quotes, multi-asset sparklines, and market analytics across US stocks, world indices, crypto, forex, and bonds.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
